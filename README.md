@@ -56,15 +56,7 @@ Simply visit **[https://samuux23.github.io/CI_project/](https://samuux23.github.
    # Open: http://localhost:5000
    ```
 
-4. **Streamlit App**
-   ```bash
-   cd webapp
-   pip install -r requirements_streamlit.txt
-   streamlit run streamlit_app.py
-   # Open: http://localhost:8501
-   ```
-
-5. **Windows Quick Start**
+4. **Windows Quick Start**
    - Double-click `webapp/start_app.bat`
 
 ## 📊 Model Performance
@@ -78,29 +70,28 @@ Simply visit **[https://samuux23.github.io/CI_project/](https://samuux23.github.
 ## 🏗️ Project Structure
 
 ```
-CI_project/
-├── webapp/                       # 🌐 Web Applications Folder
-│   ├── index.html               # Static web app (GitHub Pages)
-│   ├── streamlit_app.py         # Streamlit application
+CIS_6005/
+├── backend/                      # 🔧 Backend API Services
+│   ├── main.py                  # FastAPI backend server
+│   ├── requirements.txt         # Backend dependencies
+│   └── requirements_simple.txt  # Simplified dependencies
+├── frontend/                    # 🎨 React Frontend Application
+│   ├── package.json            # Node.js dependencies
+│   ├── public/                 # Static assets
+│   └── src/                    # React source code
+├── webapp/                      # 🌐 Web Applications Folder
+│   ├── index.html              # Static web app (GitHub Pages)
 │   ├── personality_predictor_app.py # Flask version (single file)
-│   ├── test_frontend.html       # Test frontend
-│   ├── README.md                # Web app documentation
-│   ├── requirements_single_app.txt # Flask dependencies
-│   ├── requirements_streamlit.txt  # Streamlit dependencies
-│   ├── start_app.bat            # Windows startup script
-│   ├── _redirects               # GitHub Pages config
-│   ├── README_SINGLE_APP.md     # Single app guide
-│   ├── README_TEST_APP.md       # Test app guide
-│   └── DEPLOYMENT.md            # Deployment guide
-├── Final_Code.py                # 🧠 Complete ML Pipeline
-├── requirements.txt             # Python dependencies
+│   └── README.md               # Web app documentation
+├── Final_Code.py               # 🧠 Complete ML Pipeline
+├── requirements.txt            # Python dependencies
 ├── best_comprehensive_model.pkl # Trained model
 ├── preprocessor_comprehensive.pkl # Data preprocessor
-├── train.csv                    # Training dataset
-├── test.csv                     # Test dataset
-├── README.md                    # This file
-└── .github/workflows/           # GitHub Actions
-    └── streamlit-deploy.yml     # Deployment workflow
+├── train.csv                   # Training dataset
+├── test.csv                    # Test dataset
+├── README.md                   # This file
+└── .github/workflows/          # GitHub Actions
+    └── streamlit-deploy.yml    # Deployment workflow
 ```
 
 ## 🎨 Technologies Used
@@ -139,13 +130,6 @@ The `webapp/personality_predictor_app.py` provides:
 - ✅ Uses actual trained ML model
 - ✅ Easy local deployment
 - ✅ Single file solution
-
-#### Streamlit Version
-The `webapp/streamlit_app.py` offers:
-- ✅ Interactive Streamlit interface
-- ✅ Uses the actual trained ML model
-- ✅ Real-time predictions
-- ✅ Professional data science interface
 
 ## 🚀 Deployment
 
